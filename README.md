@@ -1,4 +1,5 @@
 ## Hi there 👋
+<img width="1411" height="543" alt="aws-analytics" src="https://github.com/user-attachments/assets/9c89f1b3-de01-406a-877d-e498e06b8bf1" />
 
 I'm Aamir. An Economist turned Data Analyst with expertise in quantitative analysis, financial modeling, statistical inference, and data storytelling.
 Analysing market trends and business metrics using SQL and Python.
