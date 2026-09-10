@@ -1,20 +1,21 @@
 ## Hi there 👋
 <img width="1411" height="543" alt="aws-analytics" src="https://github.com/user-attachments/assets/9c89f1b3-de01-406a-877d-e498e06b8bf1" />
 
-I'm Aamir. An Economist turned Data Analyst with expertise in quantitative analysis, financial modeling, statistical inference, and data storytelling.
-Analysing market trends and business metrics using SQL and Python.
-Building statistical and econometric models to derive actionable insights.
-Developing interactive dashboards on Power BI.
-Performing ad-hoc financial and data analysis using Excel and Google Sheets.
+I'm Aamir. An Economist turned Data Analyst with expertise in data storytelling. I started out asking why markets move the way they do, and ended up obsessed with the data that explains it. That mix is what I bring to every project. I don't just run the numbers, I want to know the story behind them.
+
+🔍 What I do:\
+Dig into market trends and business metrics using SQL and Python\
+Build models that turn raw data into decisions, not just charts\
+Design Power BI dashboards that people actually want to open\
+Handle ad-hoc financial and data analysis in Excel and Google Sheets when speed matters more than scale
 
 📚 Projects\
-Welcome to my portfolio, where I showcase my data analytics and economic modeling projects.
+Welcome to my portfolio, where I showcase my data science projects.
 
 🛠️ Tools\
 Languages: SQL, Python, R\
 Databases: PostgreSQL, Redshift, MySQL\
 Visualization & Analytics: Excel, Power BI, Amazon QuickSight\
-Statistical Modeling: Econometrics, Time Series Analysis, A/B Testing
 <!--
 **aamirpirbhai/aamirpirbhai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
